@@ -92,6 +92,7 @@
 		"empty": "No past weeks yet.\nA week is counted the day after it takes place."
 	},
 	"weather": {
+		"weather-uv": "UV index (clear sky)",
 		"weather-temperature": "Temperature",
 		"weather-chill": "Chill factor",
 		"weather-wind": "Wind",
