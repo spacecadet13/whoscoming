@@ -158,6 +158,8 @@
 			"time-label": "Time",
 			"time-placeholder": "Enter...",
 			"time-placeholder-event": "Time",
+			"start-time-label": "Start time",
+			"end-time-label": "End time (optional)",
 			"section-optional-fields": "Optional fields",
 			"location-label": "Location",
 			"location-placeholder": "Where is your event taking place?",
@@ -247,6 +249,21 @@
 			"tooltip-to-go-disabled": "Only shown when you event has a minimum number of attendees.",
 			"tooltip-seats-left-disabled": "Only shown when you event has a maximum number of attendees.",
 			"tooltip-see-you-on-disabled": "Only shown when your event is of the type 'Weekly' and has a minimum number of attendees."
+		},
+		"weather": {
+			"section-headline": "Weather forecast",
+			"section-description": "Choose a place and your invitees can see the forecast for the next event from about 9 days before. It's also saved with past events. The town or neighbourhood is precise enough. Weather data from MET Norway, place search from OpenStreetMap.",
+			"location-label": "Location for the forecast",
+			"location-placeholder": "Search e.g. Nørrebroparken, Copenhagen",
+			"searching": "Searching…",
+			"no-results": "No places found. Try adding the city.",
+			"selected-location": "Forecast for: ",
+			"remove-location": "Remove",
+			"suggestion-question": "Show the forecast for ",
+			"suggestion-accept": "Yes, use this place",
+			"suggestion-dismiss": "No thanks",
+			"preview-loading": "Getting the forecast…",
+			"preview-none": "No forecast for the next event yet – it shows about 9 days before."
 		}
 	}
 }

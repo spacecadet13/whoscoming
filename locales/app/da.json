@@ -158,6 +158,8 @@
 			"time-label": "Tidspunkt",
 			"time-placeholder": "Indtast...",
 			"time-placeholder-event": "Tidspunkt",
+			"start-time-label": "Starttidspunkt",
+			"end-time-label": "Sluttidspunkt (valgfrit)",
 			"section-optional-fields": "Valgfrie felter",
 			"location-label": "Sted",
 			"location-placeholder": "Hvor finder din event sted?",
@@ -247,6 +249,21 @@
 			"tooltip-to-go-disabled": "Vises kun når din event har et minimum antal deltagere.",
 			"tooltip-seats-left-disabled": "Vises kun når din event har et maksimum antal deltagere.",
 			"tooltip-see-you-on-disabled": "Vises kun når din event er af typen 'Ugentlig' og har et minimum antal deltagere."
+		},
+		"weather": {
+			"section-headline": "Vejrudsigt",
+			"section-description": "Vælg et sted, så kan dine inviterede se vejrudsigten for næste event fra ca. 9 dage før. Den gemmes også med tidligere events. Byen eller bydelen er præcis nok. Vejrdata fra MET Norway, stedsøgning fra OpenStreetMap.",
+			"location-label": "Sted for vejrudsigten",
+			"location-placeholder": "Søg fx Nørrebroparken, København",
+			"searching": "Søger…",
+			"no-results": "Ingen steder fundet. Prøv at tilføje byen.",
+			"selected-location": "Vejrudsigt for: ",
+			"remove-location": "Fjern",
+			"suggestion-question": "Vis vejrudsigt for ",
+			"suggestion-accept": "Ja, brug dette sted",
+			"suggestion-dismiss": "Nej tak",
+			"preview-loading": "Henter vejrudsigt…",
+			"preview-none": "Der er endnu ingen vejrudsigt for næste event – den vises ca. 9 dage før."
 		}
 	}
 }
