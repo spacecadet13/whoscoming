@@ -63,7 +63,6 @@
 		"deleted-on": "Denne person blev slettet",
 		"recover": "Gendan",
 		"delete-permanently": "Slet permanent",
-		"delete-permanently-confirm": "Are you sure you want to delete this person PERMANENTLY? The person and all their stats associated with this event will be lost.\n\nThere's no way to undo this!",
 		"delete-permanently-confirm": "Er du sikker på at du vil slette denne person PERMANENT? Personen og al vedkommendes statistik for dette event vil gå tabt.\n\n Der er ingen måde at fortryde dette på!",
 		"cancel": "Fortryd",
 		"toast-restored": "er tilbage på listen",
@@ -91,5 +90,17 @@
 		"load-error": "Kunne ikke loade tidligere events. Prøv at genindlæse siden.",
 		"not-weekly": "Statistik samles kun ind for ugentlige events.",
 		"empty": "Der er ingen tidligere events endnu.\nEn event registreres dagen efter den har fundet sted."
+	},
+	"weather": {
+		"weather-temperature": "Temperatur",
+		"weather-chill": "Chillfaktor",
+		"weather-wind": "Vind",
+		"weather-gusts": "Vindstød",
+		"weather-gusts-na": "Vindstød vises tættere på eventen",
+		"weather-rain-chance": "Risiko for regn",
+		"weather-source": "Vejrdata: MET Norway",
+		"forecasts": {
+			
+		}
 	}
 }
