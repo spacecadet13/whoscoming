@@ -90,5 +90,17 @@
 		"load-error": "Couldn't load the stats. Try reloading the page.",
 		"not-weekly": "Stats are only collected for weekly events.",
 		"empty": "No past weeks yet.\nA week is counted the day after it takes place."
+	},
+	"weather": {
+		"weather-temperature": "Temperature",
+		"weather-chill": "Chill factor",
+		"weather-wind": "Wind",
+		"weather-gusts": "Gusts",
+		"weather-gusts-na": "Gusts are shown closer to the event",
+		"weather-rain-chance": "Risk of rain",
+		"weather-source": "Weather data: MET Norway",
+		"forecasts": {
+			
+		}
 	}
 }
