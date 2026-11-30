@@ -100,6 +100,7 @@
 		"weather-rain-chance": "Risk of rain",
 		"weather-source": "Weather data: MET Norway",
 		"forecasts": {
+			"sunny": "Sunny",
 			"clearsky": "Clear sky",
 			"fair": "Fair",
 			"partlycloudy": "Partly cloudy",
