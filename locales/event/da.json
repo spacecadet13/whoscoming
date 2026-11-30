@@ -92,6 +92,7 @@
 		"empty": "Der er ingen tidligere events endnu.\nEn event registreres dagen efter den har fundet sted."
 	},
 	"weather": {
+		"weather-uv": "UV-indeks (klar himmel)",
 		"weather-temperature": "Temperatur",
 		"weather-chill": "Chillfaktor",
 		"weather-wind": "Vind",
