@@ -100,9 +100,10 @@
 		"weather-rain-chance": "Risiko for regn",
 		"weather-source": "Vejrdata: MET Norway",
 		"forecasts": {
+			"sunny": "Solrigt",
 			"clearsky": "Klart vejr",
 			"fair": "Let skyet",
-			"partlycloudy": "Delvis skyet",
+			"partlycloudy": "Delvist skyet",
 			"cloudy": "Overskyet",
 			"fog": "Tåge",
 			"lightrainshowers": "Lette regnbyger",
