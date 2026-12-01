@@ -264,7 +264,7 @@
 			"no-results": "No places found. Try adding the city.",
 			"selected-location": "Forecast for: ",
 			"remove-location": "Remove",
-			"suggestion-question": "Show the forecast for ",
+			"suggestion-question": "Suggestion: ",
 			"suggestion-accept": "Yes, use this place",
 			"suggestion-dismiss": "No thanks",
 			"preview-loading": "Getting the forecast...",
