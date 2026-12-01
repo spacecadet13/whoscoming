@@ -257,16 +257,12 @@
 			"section-description-recurring": "Show a weather forecast for each event.",
 			"section-footer": "The forecast can be shown up to nine days before the event and is updated every 2 hours. Weather data: MET Norway. Place search: OpenStreetMap.",
 			"missing-start-time": "The forecast needs a time – enter a start time further up.",
-			"section-description": "Choose a place and your invitees can see the forecast for the next event from about 9 days before. It's also saved with past events. The town or neighbourhood is precise enough. Weather data from MET Norway, place search from OpenStreetMap.",
 			"location-label": "Location for the forecast",
 			"location-placeholder": "Enter a location...",
 			"searching": "Searching...",
 			"no-results": "No places found. Try adding the city.",
-			"selected-location": "Forecast for: ",
 			"remove-location": "Remove",
 			"suggestion-question": "Suggestion: ",
-			"suggestion-accept": "Yes, use this place",
-			"suggestion-dismiss": "No thanks",
 			"preview-loading": "Getting the forecast...",
 			"preview-none": "No forecast for the next event yet – it shows about 9 days before."
 		}

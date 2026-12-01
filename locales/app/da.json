@@ -257,16 +257,12 @@
 			"section-description-recurring": "Få vist en vejrudsigt for hver event.",
 			"section-footer": "Vejrudsigten kan vises op til ni dage før eventen, og opdateres hver 2. time. Vejrdata: MET Norway. Stedsøgning: OpenStreetMap.",
 			"missing-start-time": "Vejrudsigten skal bruge et tidspunkt – indtast starttidspunkt længere oppe.",
-			"section-description": "Vælg et sted, så kan dine inviterede se vejrudsigten for næste event fra ca. 9 dage før. Den gemmes også med tidligere events. Byen eller bydelen er præcis nok. Vejrdata fra MET Norway, stedsøgning fra OpenStreetMap.",
 			"location-label": "Sted for vejrudsigten",
 			"location-placeholder": "Indtast en lokation...",
 			"searching": "Søger...",
 			"no-results": "Ingen steder fundet. Prøv at tilføje byen. Eller skriv på engelsk.",
-			"selected-location": "Vejrudsigt for: ",
 			"remove-location": "Fjern",
 			"suggestion-question": "Forslag: ",
-			"suggestion-accept": "Ja, brug dette sted",
-			"suggestion-dismiss": "Nej tak",
 			"preview-loading": "Henter vejrudsigt...",
 			"preview-none": "Der er endnu ingen vejrudsigt for næste event – den vises ca. 9 dage før."
 		}
