@@ -262,7 +262,8 @@
 			"remove-location": "Remove",
 			"suggestion-question": "Suggestion: ",
 			"preview-loading": "Getting the forecast...",
-			"preview-none": "No forecast for the next event yet – it shows about 9 days before."
+			"preview-none": "No forecast for the next event yet – it shows about 9 days before.",
+			"preview-passed": "The event has already taken place, so the forecast is no longer shown."
 		}
 	}
 }

@@ -262,7 +262,8 @@
 			"remove-location": "Fjern",
 			"suggestion-question": "Forslag: ",
 			"preview-loading": "Henter vejrudsigt...",
-			"preview-none": "Der er endnu ingen vejrudsigt for næste event – den vises ca. 9 dage før."
+			"preview-none": "Der er endnu ingen vejrudsigt for næste event – den vises ca. 9 dage før.",
+			"preview-passed": "Eventen har allerede fundet sted, og vejrudsigten vises derfor ikke længere."
 		}
 	}
 }
