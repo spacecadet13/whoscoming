@@ -151,6 +151,8 @@
 			"frequency-one-off-description": "Din event forbliver online, som det er, indtil du ændrer eller sletter den.",
 			"frequency-weekly": "Ugentlig",
 			"frequency-weekly-description": "Sætter automatisk datoen for den næste event ud fra den ugedag, du vælger. De inviteredes tilmeldingsstatus nulstilles dagen efter eventen.",
+			"frequency-custom": "Tilpasset",
+			"frequency-custom-description": "Vælg op til 12 datoer. Hver dato kan have sit eget tidspunkt, sted og detaljer. De inviteredes tilmeldingsstatus nulstilles dagen efter hver event.",
 			"date-and-time-label": "Dato",
 			"date-and-time-placeholder": "Dato...",
 			"date-and-time-placeholder-event": "Tilføj dato",

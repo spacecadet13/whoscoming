@@ -151,6 +151,8 @@
 			"frequency-one-off-description": "Your event will stay online as is until you change or delete it.",
 			"frequency-weekly": "Weekly",
 			"frequency-weekly-description": "Automatically sets the date of the next event based on the weekday you set. Invitees' attendance status is reset the day after the event.",
+			"frequency-custom": "Custom",
+			"frequency-custom-description": "Pick up to 12 dates. Each date can have its own time, location and details. Invitees' attendance status is reset the day after each event.",
 			"date-and-time-label": "Date",
 			"date-and-time-placeholder": "Date...",
 			"date-and-time-placeholder-event": "Add date",
