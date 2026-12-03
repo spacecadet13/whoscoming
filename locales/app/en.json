@@ -251,6 +251,17 @@
 			"tooltip-seats-left-disabled": "Only shown when you event has a maximum number of attendees.",
 			"tooltip-see-you-on-disabled": "Only shown when your event is of the type 'Weekly' and has a minimum number of attendees."
 		},
+		"settings": {
+			"tab-label": "Settings",
+			"section-history": "History and stats",
+			"history-description": "You can collect stats for your events and choose whether they're available to all invitees or only you and your admins. Stats can be recorded for both the event and the individual people on it. Both are available from the ☰ menu in the top-right corner.",
+			"past-events-label": "Past events",
+			"scoreboard-label": "Scoreboard: Personal stats",
+			"visibility-everyone": "All invitees",
+			"visibility-admins": "You and admins",
+			"visibility-off": "Off",
+			"history-storage-off-note": "Both are off, so no new history is kept. What's already saved can still be seen by organizers."
+		},
 		"weather": {
 			"section-headline": "Weather forecast",
 			"section-description-one-off": "Show a weather forecast at the top of the event.",

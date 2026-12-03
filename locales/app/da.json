@@ -251,6 +251,17 @@
 			"tooltip-seats-left-disabled": "Vises kun når din event har et maksimum antal deltagere.",
 			"tooltip-see-you-on-disabled": "Vises kun når din event er af typen 'Ugentlig' og har et minimum antal deltagere."
 		},
+		"settings": {
+			"tab-label": "Indstillinger",
+			"section-history": "Historik og statistik",
+			"history-description": "Du kan indsamle statistik for dine events, og vælge om de skal være tilgængelige for alle inviterede eller kun dig og dine administratorer. Der kan registreres statistik for både eventen og de enkelte personer på den. Begge er tilgængelige via ☰-menuen i øverste højre hjørne.",
+			"past-events-label": "Tidligere events",
+			"scoreboard-label": "Scoreboard: Personstatistik",
+			"visibility-everyone": "Alle inviterede",
+			"visibility-admins": "Dig og administratorer",
+			"visibility-off": "Fra",
+			"history-storage-off-note": "Begge er slået fra, og der gemmes derfor ingen ny historik. Det, der allerede er gemt, kan stadig ses af arrangører."
+		},
 		"weather": {
 			"section-headline": "Vejrudsigt",
 			"section-description-one-off": "Få vist en vejrudsigt øverst på eventen.",
