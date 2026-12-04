@@ -263,7 +263,8 @@
 			"history-storage-off-note": "Both stats are off, and no new history is kept. What's already saved can still be seen by you and admins.",
 			"section-time-zone": "Time zone",
 			"time-zone-label": "Event time zone",
-			"time-zone-info": "Decides when a new week or date begins (at midnight) and which time the weather forecast is for. Choose the time zone your event takes place in."
+			"time-zone-info": "Decides when a new week or date begins (at midnight) and which time the weather forecast is for. Choose the time zone your event takes place in.",
+			"stats-recurring-only": "Stats are only collected for recurring events. Choose a frequency other than One-off to turn them on."
 		},
 		"weather": {
 			"section-headline": "Weather forecast",
