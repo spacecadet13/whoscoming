@@ -260,7 +260,10 @@
 			"visibility-everyone": "Alle inviterede",
 			"visibility-admins": "Dig og admins",
 			"visibility-off": "Fra",
-			"history-storage-off-note": "Begge statistikker slået fra, og der gemmes derfor ingen ny historik. Det, der allerede er gemt, kan stadig ses af dig og admins."
+			"history-storage-off-note": "Begge statistikker slået fra, og der gemmes derfor ingen ny historik. Det, der allerede er gemt, kan stadig ses af dig og admins.",
+			"section-time-zone": "Tidszone",
+			"time-zone-label": "Eventens tidszone",
+			"time-zone-info": "Bestemmer hvornår en ny uge eller dato begynder (ved midnat), og hvilket tidspunkt vejrudsigten gælder for. Vælg den tidszone, din event foregår i."
 		},
 		"weather": {
 			"section-headline": "Vejrudsigt",
