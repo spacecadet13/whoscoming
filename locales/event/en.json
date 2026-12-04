@@ -93,7 +93,16 @@
 		"box-most-attendees-header": "Most attendees",
 		"load-error": "Couldn't load the stats. Try reloading the page.",
 		"not-weekly": "Stats are only collected for weekly events.",
-		"empty": "No past weeks yet.\nA week is counted the day after it takes place."
+		"empty": "No past weeks yet.\nA week is counted the day after it takes place.",
+		"chart-title": "Attendees over the last year",
+		"empty-custom": "No past events yet.\nAn event is counted the day after it takes place.",
+		"legend-held": "Took place",
+		"minimum": "Minimum",
+		"legend-cancelled": "Cancelled",
+		"header-tooltip-part2-custom": "Stats are updated the day after each event.\n\nPress the bars in the chart to see who attended each event.",
+		"box-current-streak-footer-custom": "in a row",
+		"box-best-streak-footer-custom": "in a row",
+		"attendee": "attendee"
 	},
 	"weather": {
 		"weather-uv": "UV index (clear sky)",

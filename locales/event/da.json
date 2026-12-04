@@ -93,7 +93,16 @@
 		"box-most-attendees-header": "Flest deltagere",
 		"load-error": "Kunne ikke loade tidligere events. Prøv at genindlæse siden.",
 		"not-weekly": "Statistik samles kun ind for ugentlige events.",
-		"empty": "Der er ingen tidligere events endnu.\nEn event registreres dagen efter den har fundet sted."
+		"empty": "Der er ingen tidligere events endnu.\nEn event registreres dagen efter den har fundet sted.",
+		"chart-title": "Deltagere det seneste år",
+		"empty-custom": "Der er ingen tidligere events endnu.\nEn event registreres dagen efter den har fundet sted.",
+		"legend-held": "Blev afholdt",
+		"minimum": "Minimum",
+		"legend-cancelled": "Aflyst",
+		"header-tooltip-part2-custom": "Tallene opdateres dagen efter hver event.\n\nTryk på søjlerne for at se hvem der deltog i den pågældende event.",
+		"box-current-streak-footer-custom": "i træk",
+		"box-best-streak-footer-custom": "i træk",
+		"attendee": "deltager"
 	},
 	"weather": {
 		"weather-uv": "UV-indeks (klar himmel)",
