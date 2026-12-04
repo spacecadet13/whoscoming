@@ -186,7 +186,7 @@
 			"custom-empty-field": "(tomt felt)",
 			"custom-changed-title": "Ændret:",
 			"custom-hint-first": "Udfyld info nedenfor. Den kopieres over på de efterfølgende datoer, du har valgt.",
-			"custom-hint-same": "Samme info som forrige dato. Du kan overskrive de enkelte felter nedenfor.",
+			"custom-hint-same": "Datoen har samme info som forrige dato. Du kan overskrive de enkelte felter nedenfor.",
 			"custom-hint-changed-rewind": "Felter med grøn tilbage-pil er ændret. Klik på pilen for at nulstille feltet.",
 			"custom-upcoming-date-singular": "kommende dato valgt",
 			"custom-upcoming-date-plural": "kommende datoer valgt",
