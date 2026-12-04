@@ -186,7 +186,7 @@
 			"custom-empty-field": "(empty field)",
 			"custom-changed-title": "Changed:",
 			"custom-hint-first": "Fill in info below. It will also apply to later dates you've selected.",
-			"custom-hint-same": "Same details as the previous date. You can change individual fields for this event below.",
+			"custom-hint-same": "This date has the same details as the previous one. You can overwrite individual fields below.",
 			"custom-hint-changed-rewind": "Fields with a green back-arrow has been changed for this date. Click it to reset.",
 			"custom-upcoming-date-singular": "upcoming date selected",
 			"custom-upcoming-date-plural": "upcoming dates selected",
