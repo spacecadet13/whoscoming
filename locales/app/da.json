@@ -148,7 +148,7 @@
 			"title-placeholder-event": "Tilføj titel",
 			"frequency-label": "Hyppighed",
 			"frequency-one-off": "Enkeltstående",
-			"frequency-one-off-description": "Din event forbliver online, som det er, indtil du ændrer eller sletter den.",
+			"frequency-one-off-description": "Din event forbliver online, som den er, indtil du ændrer eller sletter den.",
 			"frequency-weekly": "Ugentlig",
 			"frequency-weekly-description": "Sætter automatisk datoen for den næste event ud fra den ugedag, du vælger. De inviteredes tilmeldingsstatus nulstilles dagen efter eventen.",
 			"frequency-custom": "Vælg selv datoer",
