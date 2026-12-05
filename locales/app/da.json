@@ -276,6 +276,8 @@
 			"history-description": "Du kan indsamle statistik for dine events, og vælge om de skal være tilgængelige for alle inviterede eller kun dig og dine administratorer. Der kan registreres statistik for både eventen og de enkelte personer på den. Begge er tilgængelige via ☰-menuen i øverste højre hjørne af eventen.",
 			"past-events-label": "Tidligere events",
 			"scoreboard-label": "Scoreboard: Personstatistik",
+			"past-events-info": "En oversigt over tidligere datoer med deltagerlister og statistik for eventen, fx fremmøde over tid. Vælg, hvem der kan se den.",
+			"scoreboard-info": "En rangliste over deltagerne med personlig statistik, fx antal fremmøder og streaks. Vælg, hvem der kan se den.",
 			"visibility-everyone": "Alle inviterede",
 			"visibility-admins": "Dig og admins",
 			"visibility-off": "Fra",

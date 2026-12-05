@@ -276,6 +276,8 @@
 			"history-description": "You can collect stats for your events and choose whether they're available to all invitees or only you and your admins. Stats can be recorded for both the event and the individual people on it. Both are available from the ☰ menu in the top-right corner of the event.",
 			"past-events-label": "Past events",
 			"scoreboard-label": "Scoreboard: Personal stats",
+			"past-events-info": "An overview of past dates with attendee lists and event stats, such as attendance over time. Choose who can see it.",
+			"scoreboard-info": "A ranking of attendees with personal stats, such as attendance count and streaks. Choose who can see it.",
 			"visibility-everyone": "All invitees",
 			"visibility-admins": "You and admins",
 			"visibility-off": "Off",
