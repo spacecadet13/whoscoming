@@ -290,7 +290,7 @@
 			"inactive-description": "Automatisk oprydning på deltagerlisten, hvor personer, der har været inaktive i længere tid, skjules. Skjulte personer flyttes til en inaktiv liste, og kan nemt hentes frem igen. Deres statistik påvirkes ikke.",
 			"inactive-recurring-only": "Personer kan kun skjules på events, der gentages. Vælg en anden hyppighed end Enkeltstående for at slå det til.",
 			"inactive-after-weeks": "Efter {n} uger uden svar",
-			"inactive-after-dates": "Efter {n} datoer uden svar"
+			"inactive-after-dates": "Efter {n} events uden svar"
 		},
 		"weather": {
 			"section-headline": "Vejrudsigt",
