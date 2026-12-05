@@ -88,7 +88,12 @@
 		"toast-name-taken-prefix": "En person ved navn",
 		"toast-name-taken-suffix": "er allerede på listen",
 		"toast-purged": "blev slettet permanent",
-		"toast-purge-failed": "Kunne ikke slette personen. Prøv venligst igen."
+		"toast-purge-failed": "Kunne ikke slette personen. Prøv venligst igen.",
+		"history-attended": "Deltog",
+		"history-missed": "Deltog ikke",
+		"history-no-show": "Var tilmeldt, men dukkede ikke op",
+		"history-cancelled": "Aflyst – for få tilmeldte",
+		"history-upcoming": "Kommende event"
 	},
 	"past-events": {
 		"header": "Tidligere events",

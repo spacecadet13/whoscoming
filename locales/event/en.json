@@ -88,7 +88,12 @@
 		"toast-name-taken-prefix": "Someone called",
 		"toast-name-taken-suffix": "is already on the list",
 		"toast-purged": "was deleted permanently",
-		"toast-purge-failed": "Couldn't delete the person. Please try again."
+		"toast-purge-failed": "Couldn't delete the person. Please try again.",
+		"history-attended": "Attended",
+		"history-missed": "Didn't attend",
+		"history-no-show": "Was registered but didn't show up",
+		"history-cancelled": "Cancelled – too few registered",
+		"history-upcoming": "Upcoming event"
 	},
 	"past-events": {
 		"header": "Past events",
