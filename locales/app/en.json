@@ -290,7 +290,7 @@
 			"inactive-description": "Automatically tidy up the attendee list by hiding people who haven't been active for a while. Hidden people are moved to an inactive list and can easily be brought back. Their stats aren't affected.",
 			"inactive-recurring-only": "People can only be hidden on events that repeat. Choose a frequency other than One-off to turn it on.",
 			"inactive-after-weeks": "After {n} weeks without an answer",
-			"inactive-after-dates": "After {n} dates without an answer"
+			"inactive-after-dates": "After {n} events without an answer"
 		},
 		"weather": {
 			"section-headline": "Weather forecast",
