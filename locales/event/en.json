@@ -70,6 +70,8 @@
 		"latest-attendance-tooltip": "The date of the latest event the person attended.",
 		"profile-created": "Profile created",
 		"ratio": "Ratio",
+		"ratio-tooltip": "Attendance percentage since the person was created",
+		"ratio-tooltip-date": "Attendance percentage since the person was created on {date}",
 		"ratio-detail": "attendance percentage",
 		"streak-badge-tooltip": "attendances in a row",
 		"attendance-badge-tooltip": "attendances",

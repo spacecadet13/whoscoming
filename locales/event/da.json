@@ -70,6 +70,8 @@
 		"latest-attendance-tooltip": "Den seneste event, personen deltog i.",
 		"profile-created": "Profil oprettet",
 		"ratio": "Ratio",
+		"ratio-tooltip": "Procentmæssig deltagelse siden personen blev oprettet",
+		"ratio-tooltip-date": "Procentmæssig deltagelse siden personen blev oprettet {date}",
 		"ratio-detail": "deltagelsesprocent",
 		"streak-badge-tooltip": "deltagelser i træk",
 		"attendance-badge-tooltip": "deltagelser",
