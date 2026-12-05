@@ -93,7 +93,7 @@
 		"history-missed": "Didn't attend",
 		"history-no-show": "Was registered but didn't show up",
 		"history-cancelled": "Cancelled – too few registered",
-		"history-upcoming": "Upcoming event"
+		"history-upcoming": "Not held yet"
 	},
 	"past-events": {
 		"header": "Past events",
