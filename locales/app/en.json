@@ -285,7 +285,10 @@
 			"section-time-zone": "Time zone",
 			"time-zone-label": "Event time zone",
 			"time-zone-info": "Decides when a new week or date begins (at midnight) and which time the weather forecast is for. Choose the time zone your event takes place in.",
-			"stats-recurring-only": "Stats are only collected for recurring events. Choose a frequency other than One-off to turn them on."
+			"stats-recurring-only": "Stats are only collected for recurring events. Choose a frequency other than One-off to turn them on.",
+			"section-inactive": "Hide inactive people",
+			"inactive-description": "Automatically tidy up the attendee list by hiding people who haven't been active for a while. Hidden people are moved to an inactive list and can easily be brought back. Their stats aren't affected.",
+			"inactive-recurring-only": "People can only be hidden on events that repeat. Choose a frequency other than One-off to turn it on."
 		},
 		"weather": {
 			"section-headline": "Weather forecast",
