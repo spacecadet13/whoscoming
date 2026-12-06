@@ -55,7 +55,7 @@
 		"attended": "Attended",
 		"unregistered": "Unregistered",
 		"missed": "Missed",
-		"missed-tooltip": "Number of events the person didn't attend because they were unregistered or didn't answer.",
+		"missed-tooltip": "Number of events {name:the person} didn't attend because they unregistered or didn't answer.",
 		"no-shows": "No-shows",
 		"no-shows-tooltip": "The person was registered but didn't show up.",
 		"average-response-time": "Response time",

@@ -55,7 +55,7 @@
 		"attended": "Deltagelser",
 		"unregistered": "Afmeldinger",
 		"missed": "Misset",
-		"missed-tooltip": "Antal events personen ikke deltog i, fordi vedkommende var frameldt eller ikke afgav noget svar.",
+		"missed-tooltip": "Antal events {name:personen} ikke har deltaget i grundet afmelding eller manglende svar.",
 		"no-shows": "No-shows",
 		"no-shows-tooltip": "Personen var tilmeldt, men dukkede ikke op.",
 		"average-response-time": "Svartid",
