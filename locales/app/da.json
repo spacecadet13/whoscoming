@@ -355,7 +355,7 @@
 		"delete": "Slet",
 		"remove": "Fjern meddelelse",
 		"cancel-help": "Eventen markeres tydeligt med \"Aflyst\"-badge og datoen for eventen streges ud.\n\nAlle personer på eventen vises grå uanset tidligere tilmelding, og ingen kan til- eller framelde sig imens aflysningen er aktiv.",
-		"future-preview-info": "Meddelelsen vises kun som preview på eventen og forsvinder, når du gemmer, fordi du har valgt fremtidige events. Den vises igen fra den første valgte event.",
+		"future-preview-info": "Meddelelsen vises kun som preview på eventen, så du kan se hvordan den kommer til at se ud. Den forsvinder igen når du gemmer, fordi du har valgt fremtidige events, og vises igen når vi når til disse events.",
 		"tab-new": "Skriv meddelelse",
 		"tab-earlier": "Tidligere meddelelser",
 		"history-empty": "Der er ingen tidligere meddelelser endnu. Når en meddelelse udløber eller du selv fjerner den, kan du finde den her og bruge den igen.",
