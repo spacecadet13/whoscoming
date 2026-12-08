@@ -346,7 +346,7 @@
 		"headline-placeholder": "Short headline...",
 		"cancel-label": "Cancel the event",
 		"duration-label": "Shown",
-		"intro": "Show a highlighted message on the event, e.g. if it's cancelled or you want to remind the invitees of something.",
+		"intro": "Show a highlighted message on the event, e.g. if it's cancelled or you have an important message to your invitees.",
 		"range-hint-events": "Tap the first and the last event the announcement is for.",
 		"headline": "Announcement",
 		"history-intro": "Pick an earlier announcement to use it again. You can edit the message and dates afterwards.",
