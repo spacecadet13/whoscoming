@@ -380,7 +380,7 @@
 	"year-calendar": {
 		"empty-year": "Der er ingen events i {year} endnu.",
 		"held": "Afholdt",
-		"cancelled-low": "Aflyst – for få tilmeldte",
+		"cancelled-low": "Aflyst – ikke nok tilmeldte",
 		"cancelled": "Aflyst",
 		"none": "Ingen event",
 		"upcoming": "Kommende"

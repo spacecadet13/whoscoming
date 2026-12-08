@@ -92,7 +92,7 @@
 		"history-attended": "Deltog",
 		"history-missed": "Deltog ikke",
 		"history-no-show": "Var tilmeldt, men dukkede ikke op",
-		"history-cancelled": "Aflyst – for få tilmeldte",
+		"history-cancelled": "Aflyst – ikke nok tilmeldte",
 		"history-upcoming": "Ikke afholdt endnu",
 		"history-not-joined": "{name:Personen} var endnu ikke oprettet ved denne event",
 		"history-milestone-first": "Deltog for første gang",

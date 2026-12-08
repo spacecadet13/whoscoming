@@ -92,7 +92,7 @@
 		"history-attended": "Attended",
 		"history-missed": "Didn't attend",
 		"history-no-show": "Was registered but didn't show up",
-		"history-cancelled": "Cancelled – too few registered",
+		"history-cancelled": "Cancelled – too few attendees",
 		"history-upcoming": "Not held yet",
 		"history-not-joined": "{name:The person} hadn't joined this event yet",
 		"history-milestone-first": "Attended for the first time",
@@ -128,7 +128,7 @@
 		"box-best-streak-footer-custom": "in a row",
 		"attendee": "attendee",
 		"chart-tooltip-cancelled-title": "Cancelled",
-		"chart-tooltip-too-few": "not enough registered"
+		"chart-tooltip-too-few": "too few attendees"
 	},
 	"weather": {
 		"weather-uv": "UV index (clear sky)",
