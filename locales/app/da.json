@@ -346,7 +346,7 @@
 		"headline-placeholder": "Kort overskrift...",
 		"cancel-label": "Aflys eventen",
 		"duration-label": "Vises",
-		"intro": "Vis en fremhævet besked øverst på eventen, f.eks. hvis den er aflyst eller hvis du vil minde de inviterede om noget.",
+		"intro": "Vis en fremhævet besked øverst på eventen, f.eks. hvis den er aflyst eller du har en vigtig besked til de inviterede.",
 		"range-hint-events": "Tryk på den første og den sidste event, meddelelsen skal gælde for.",
 		"headline": "Meddelelse",
 		"history-intro": "Tag udgangspunkt i en tidligere meddelelse. Du kan herefter redigere besked og dato.",
