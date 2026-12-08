@@ -97,7 +97,8 @@
 		"history-not-joined": "{name:Personen} var endnu ikke oprettet ved denne event",
 		"history-milestone-first": "Deltog for første gang",
 		"history-milestone-streak": "Deltog {count} gange i træk",
-		"history-milestone-attended": "Deltog for {count}. gang"
+		"history-milestone-attended": "Deltog for {count}. gang",
+		"history-cancelled-by-organizer": "Aflyst"
 	},
 	"past-events": {
 		"header": "Tidligere events",
@@ -125,7 +126,9 @@
 		"header-tooltip-part2-custom": "Tallene opdateres dagen efter hver event.\n\nTryk på søjlerne for at se hvem der deltog i den pågældende event.",
 		"box-current-streak-footer-custom": "i træk",
 		"box-best-streak-footer-custom": "i træk",
-		"attendee": "deltager"
+		"attendee": "deltager",
+		"chart-tooltip-cancelled-title": "Aflyst",
+		"chart-tooltip-too-few": "ikke nok tilmeldte"
 	},
 	"weather": {
 		"weather-uv": "UV-indeks (klar himmel)",
@@ -180,5 +183,8 @@
 			"snowandthunder": "Sne og torden",
 			"heavysnowandthunder": "Kraftig sne og torden"
 		}
+	},
+	"announcement": {
+		"cancelled": "Aflyst"
 	}
 }

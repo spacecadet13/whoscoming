@@ -97,7 +97,8 @@
 		"history-not-joined": "{name:The person} hadn't joined this event yet",
 		"history-milestone-first": "Attended for the first time",
 		"history-milestone-streak": "Attended {count} times in a row",
-		"history-milestone-attended": "Attended for the {count}th time"
+		"history-milestone-attended": "Attended for the {count}th time",
+		"history-cancelled-by-organizer": "Cancelled"
 	},
 	"past-events": {
 		"header": "Past events",
@@ -125,7 +126,9 @@
 		"header-tooltip-part2-custom": "Stats are updated the day after each event.\n\nPress the bars in the chart to see who attended each event.",
 		"box-current-streak-footer-custom": "in a row",
 		"box-best-streak-footer-custom": "in a row",
-		"attendee": "attendee"
+		"attendee": "attendee",
+		"chart-tooltip-cancelled-title": "Cancelled",
+		"chart-tooltip-too-few": "not enough registered"
 	},
 	"weather": {
 		"weather-uv": "UV index (clear sky)",
@@ -180,5 +183,8 @@
 			"snowandthunder": "Snow and thunder",
 			"heavysnowandthunder": "Heavy snow and thunder"
 		}
+	},
+	"announcement": {
+		"cancelled": "Cancelled"
 	}
 }
