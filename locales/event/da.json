@@ -94,6 +94,7 @@
 		"history-no-show": "Var tilmeldt, men dukkede ikke op",
 		"history-cancelled": "Aflyst – ikke nok tilmeldte",
 		"history-upcoming": "Ikke afholdt endnu",
+		"history-today": "Afholdes i dag",
 		"history-not-joined": "{name:Personen} var endnu ikke oprettet ved denne event",
 		"history-milestone-first": "Deltog for første gang",
 		"history-milestone-streak": "Deltog {count} gange i træk",
