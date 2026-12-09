@@ -50,7 +50,8 @@
 		"log-out": "Log out",
 		"announcement": "Announcement",
 		"announcement-upcoming": "Upcoming:",
-		"announcement-from": "From"
+		"announcement-from": "From",
+		"calendar": "Calendar"
 	},
 	"profile-dialog": {
 		"headline": "Profile",
@@ -383,6 +384,15 @@
 		"cancelled-low": "Cancelled – too few attendees",
 		"cancelled": "Cancelled",
 		"none": "No event",
-		"upcoming": "Upcoming"
+		"upcoming": "Upcoming",
+		"dialog-title": "Calendar",
+		"not-created": "The event didn't exist yet",
+		"upcoming-event": "Upcoming event",
+		"next-event": "Next event",
+		"attendees-one": "{count} registered",
+		"attendees-many": "{count} registered",
+		"milestone-first": "First event held",
+		"milestone-held": "{count} events held",
+		"milestone-streak": "Held {count} weeks in a row"
 	}
 }

@@ -39,7 +39,8 @@
 		"language": "Language",
 		"light-mode": "Light mode",
 		"dark-mode": "Dark mode",
-		"create-your-own": "Create your own event"
+		"create-your-own": "Create your own event",
+		"calendar": "Calendar"
 	},
 	"language": {
 		"english": "English",

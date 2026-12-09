@@ -50,7 +50,8 @@
 		"log-out": "Log ud",
 		"announcement": "Meddelelse",
 		"announcement-upcoming": "Kommende:",
-		"announcement-from": "Fra"
+		"announcement-from": "Fra",
+		"calendar": "Kalender"
 	},
 	"profile-dialog": {
 		"headline": "Profil",
@@ -383,6 +384,15 @@
 		"cancelled-low": "Aflyst – ikke nok tilmeldte",
 		"cancelled": "Aflyst",
 		"none": "Ingen event",
-		"upcoming": "Kommende"
+		"upcoming": "Kommende",
+		"dialog-title": "Kalender",
+		"not-created": "Eventen eksisterede ikke",
+		"upcoming-event": "Kommende event",
+		"next-event": "Næste event",
+		"attendees-one": "{count} tilmeldt",
+		"attendees-many": "{count} tilmeldte",
+		"milestone-first": "Første event afholdt",
+		"milestone-held": "{count} events afholdt",
+		"milestone-streak": "Afholdt {count} uger i træk"
 	}
 }
