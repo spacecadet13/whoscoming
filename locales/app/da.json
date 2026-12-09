@@ -394,5 +394,22 @@
 		"milestone-first": "Første event afholdt",
 		"milestone-held": "{count} events afholdt",
 		"milestone-streak": "Afholdt {count} uger i træk"
+	},
+	"attendance-dialog": {
+		"menu-item": "Rediger fremmøde",
+		"title": "Rediger fremmøde",
+		"intro": "Ret status for de afholdte events de seneste 4 uger. En udeblivelse tæller som ikke deltaget.",
+		"status-attended": "Deltog",
+		"status-no-show": "Udeblev",
+		"status-missed": "Deltog ikke",
+		"own-answer": "Eget svar",
+		"own-registered": "Tilmeldt",
+		"own-unregistered": "Frameldt",
+		"own-no-reply": "Intet svar",
+		"changed-by-organizer": "Ændret af arrangør",
+		"reset": "Nulstil til eget svar",
+		"empty": "Ingen afholdte events de seneste 4 uger.",
+		"load-error": "Kunne ikke hente events. Prøv igen senere.",
+		"save-error": "Ændringen kunne ikke gemmes. Prøv igen."
 	}
 }

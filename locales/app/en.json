@@ -394,5 +394,22 @@
 		"milestone-first": "First event held",
 		"milestone-held": "{count} events held",
 		"milestone-streak": "Held {count} weeks in a row"
+	},
+	"attendance-dialog": {
+		"menu-item": "Edit attendance",
+		"title": "Edit attendance",
+		"intro": "Change the status for events held in the last 4 weeks. A no-show counts as not attended.",
+		"status-attended": "Attended",
+		"status-no-show": "No-show",
+		"status-missed": "Didn't attend",
+		"own-answer": "Own answer",
+		"own-registered": "Registered",
+		"own-unregistered": "Unregistered",
+		"own-no-reply": "No answer",
+		"changed-by-organizer": "Changed by organizer",
+		"reset": "Reset to own answer",
+		"empty": "No events were held in the last 4 weeks.",
+		"load-error": "Couldn't load the events. Try again later.",
+		"save-error": "The change couldn't be saved. Please try again."
 	}
 }

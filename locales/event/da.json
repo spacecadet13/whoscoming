@@ -130,7 +130,8 @@
 		"box-best-streak-footer-custom": "i træk",
 		"attendee": "deltager",
 		"chart-tooltip-cancelled-title": "Aflyst",
-		"chart-tooltip-too-few": "ikke nok tilmeldte"
+		"chart-tooltip-too-few": "ikke nok tilmeldte",
+		"no-show": "Udeblev"
 	},
 	"weather": {
 		"weather-uv": "UV-indeks (klar himmel)",

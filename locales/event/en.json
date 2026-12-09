@@ -130,7 +130,8 @@
 		"box-best-streak-footer-custom": "in a row",
 		"attendee": "attendee",
 		"chart-tooltip-cancelled-title": "Cancelled",
-		"chart-tooltip-too-few": "too few attendees"
+		"chart-tooltip-too-few": "too few attendees",
+		"no-show": "No-show"
 	},
 	"weather": {
 		"weather-uv": "UV index (clear sky)",
