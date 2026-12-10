@@ -428,6 +428,7 @@
 		"log-changed-to": "ændrede til",
 		"log-for": "For event:",
 		"log-load-error": "Kunne ikke hente loggen. Prøv igen senere.",
-		"log-empty": "Ingen ændringer i perioden."
+		"log-empty": "Ingen ændringer i perioden.",
+		"title-person": "Fremmøde:"
 	}
 }
