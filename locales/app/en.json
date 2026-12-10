@@ -428,6 +428,10 @@
 		"log-for": "For event:",
 		"log-load-error": "Couldn't load the log. Try again later.",
 		"log-empty": "No changes in this period.",
-		"title-person": "Attendance:"
+		"title-person": "Attendance:",
+		"log-signed-in": "Logged in as",
+		"log-device": "Device",
+		"log-network": "Network",
+		"log-other-device": "Not this person's usual device"
 	}
 }

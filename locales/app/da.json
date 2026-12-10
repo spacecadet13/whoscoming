@@ -428,6 +428,10 @@
 		"log-for": "For event:",
 		"log-load-error": "Kunne ikke hente loggen. Prøv igen senere.",
 		"log-empty": "Ingen ændringer i perioden.",
-		"title-person": "Fremmøde:"
+		"title-person": "Fremmøde:",
+		"log-signed-in": "Logget ind som",
+		"log-device": "Enhed",
+		"log-network": "Netværk",
+		"log-other-device": "Anden enhed end personens sædvanlige"
 	}
 }
