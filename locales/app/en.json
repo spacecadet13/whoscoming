@@ -417,6 +417,17 @@
 		"status-unregistered": "Unregistered",
 		"upcoming": "Upcoming",
 		"section-current": "Current event",
-		"section-past": "Past events"
+		"section-past": "Past events",
+		"tab-edit": "Edit attendance",
+		"tab-log": "Log",
+		"log-intro": "All changes to this person's answer for the upcoming event and the last 4 events, newest first. Times are in the event's time zone.",
+		"log-organizer": "Organizer",
+		"log-registered": "Registered",
+		"log-unregistered": "Unregistered",
+		"log-reset": "reset it to the person's own answer",
+		"log-changed-to": "changed it to",
+		"log-for": "For",
+		"log-load-error": "Couldn't load the log. Try again later.",
+		"log-empty": "No changes in this period."
 	}
 }
