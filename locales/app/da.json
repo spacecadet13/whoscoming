@@ -420,13 +420,13 @@
 		"section-past": "Tidligere events",
 		"tab-edit": "Rediger fremmøde",
 		"tab-log": "Log",
-		"log-intro": "Alle ændringer af personens svar for det kommende event og de seneste 4 events, nyeste først. Tidspunkter er i eventens tidszone.",
+		"log-intro": "Oversigt over alle ændringer af personens svar for indeværende og seneste 4 events.",
 		"log-organizer": "Arrangør",
 		"log-registered": "Tilmeldte sig",
 		"log-unregistered": "Frameldte sig",
 		"log-reset": "nulstillede til eget svar",
 		"log-changed-to": "ændrede til",
-		"log-for": "Gælder",
+		"log-for": "For event:",
 		"log-load-error": "Kunne ikke hente loggen. Prøv igen senere.",
 		"log-empty": "Ingen ændringer i perioden."
 	}
