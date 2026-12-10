@@ -398,7 +398,7 @@
 	"attendance-dialog": {
 		"menu-item": "Edit attendance",
 		"title": "Edit attendance",
-		"intro": "If someone gave the wrong answer, or was registered but didn't show up, you can change their answer here for the last 4 weeks. Only you and the event's admins have access to this feature.",
+		"intro": "If someone gave the wrong answer, or was registered but didn't show up, you can change their answer here for the last 4 events. Only you and the event's admins have access to this feature.",
 		"status-attended": "Attended",
 		"status-no-show": "No-show",
 		"status-missed": "Didn't attend",
@@ -408,7 +408,7 @@
 		"own-no-reply": "No answer",
 		"changed-by-organizer": "Changed by organizer",
 		"reset": "Reset to own answer",
-		"empty": "No events to change in the last 4 weeks.",
+		"empty": "No held events to change.",
 		"load-error": "Couldn't load the events. Try again later.",
 		"save-error": "The change couldn't be saved. Please try again.",
 		"no-show-tooltip": "The person was registered but didn't show up. Counts as not attended and breaks the person's streak.",

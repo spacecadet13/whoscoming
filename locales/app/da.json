@@ -398,7 +398,7 @@
 	"attendance-dialog": {
 		"menu-item": "Rediger fremmøde",
 		"title": "Rediger fremmøde",
-		"intro": "Hvis en person afgav forkert svar, eller var tilmeldt men ikke dukkede op, kan du ændre vedkommendes svar her for de seneste 4 uger. Kun du og administratorer på eventen har adgang til denne funktion.",
+		"intro": "Hvis en person afgav forkert svar, eller var tilmeldt men ikke dukkede op, kan du ændre vedkommendes svar her for de seneste 4 events. Kun du og administratorer på eventen har adgang til denne funktion.",
 		"status-attended": "Deltog",
 		"status-no-show": "No-show",
 		"status-missed": "Deltog ikke",
@@ -408,7 +408,7 @@
 		"own-no-reply": "Intet svar",
 		"changed-by-organizer": "Ændret af arrangør",
 		"reset": "Nulstil til eget svar",
-		"empty": "Ingen events at rette de seneste 4 uger.",
+		"empty": "Ingen afholdte events at rette.",
 		"load-error": "Kunne ikke hente events. Prøv igen senere.",
 		"save-error": "Ændringen kunne ikke gemmes. Prøv igen.",
 		"no-show-tooltip": "Personen var tilmeldt, men dukkede ikke op. Tæller som ikke deltaget og bryder personens streak.",
