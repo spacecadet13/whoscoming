@@ -131,7 +131,7 @@
 		"attendee": "deltager",
 		"chart-tooltip-cancelled-title": "Aflyst",
 		"chart-tooltip-too-few": "ikke nok tilmeldte",
-		"no-show": "Udeblev"
+		"no-show": "No-show"
 	},
 	"weather": {
 		"weather-uv": "UV-indeks (klar himmel)",

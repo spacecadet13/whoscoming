@@ -398,9 +398,9 @@
 	"attendance-dialog": {
 		"menu-item": "Rediger fremmøde",
 		"title": "Rediger fremmøde",
-		"intro": "Ret status for de afholdte events de seneste 4 uger. En udeblivelse tæller som ikke deltaget.",
+		"intro": "Ret status for de afholdte events de seneste 4 uger. En no-show tæller som ikke deltaget.",
 		"status-attended": "Deltog",
-		"status-no-show": "Udeblev",
+		"status-no-show": "No-show",
 		"status-missed": "Deltog ikke",
 		"own-answer": "Eget svar",
 		"own-registered": "Tilmeldt",
@@ -410,6 +410,7 @@
 		"reset": "Nulstil til eget svar",
 		"empty": "Ingen afholdte events de seneste 4 uger.",
 		"load-error": "Kunne ikke hente events. Prøv igen senere.",
-		"save-error": "Ændringen kunne ikke gemmes. Prøv igen."
+		"save-error": "Ændringen kunne ikke gemmes. Prøv igen.",
+		"no-show-tooltip": "Personen var tilmeldt, men dukkede ikke op. Tæller som ikke deltaget og bryder personens streak."
 	}
 }

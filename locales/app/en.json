@@ -410,6 +410,7 @@
 		"reset": "Reset to own answer",
 		"empty": "No events were held in the last 4 weeks.",
 		"load-error": "Couldn't load the events. Try again later.",
-		"save-error": "The change couldn't be saved. Please try again."
+		"save-error": "The change couldn't be saved. Please try again.",
+		"no-show-tooltip": "The person was registered but didn't show up. Counts as not attended and breaks the person's streak."
 	}
 }
