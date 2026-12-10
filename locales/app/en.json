@@ -398,7 +398,7 @@
 	"attendance-dialog": {
 		"menu-item": "Edit attendance",
 		"title": "Edit attendance",
-		"intro": "Change the status for events held in the last 4 weeks. A no-show counts as not attended.",
+		"intro": "Change the status for the upcoming event and events held in the last 4 weeks. A no-show counts as not attended.",
 		"status-attended": "Attended",
 		"status-no-show": "No-show",
 		"status-missed": "Didn't attend",
@@ -408,9 +408,13 @@
 		"own-no-reply": "No answer",
 		"changed-by-organizer": "Changed by organizer",
 		"reset": "Reset to own answer",
-		"empty": "No events were held in the last 4 weeks.",
+		"empty": "No events to change in the last 4 weeks.",
 		"load-error": "Couldn't load the events. Try again later.",
 		"save-error": "The change couldn't be saved. Please try again.",
-		"no-show-tooltip": "The person was registered but didn't show up. Counts as not attended and breaks the person's streak."
+		"no-show-tooltip": "The person was registered but didn't show up. Counts as not attended and breaks the person's streak.",
+		"status-no-answer": "No answer",
+		"status-registered": "Registered",
+		"status-unregistered": "Unregistered",
+		"upcoming": "Upcoming"
 	}
 }
