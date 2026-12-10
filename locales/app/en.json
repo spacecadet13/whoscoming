@@ -398,7 +398,7 @@
 	"attendance-dialog": {
 		"menu-item": "Edit attendance",
 		"title": "Edit attendance",
-		"intro": "Change the status for the upcoming event and events held in the last 4 weeks. A no-show counts as not attended.",
+		"intro": "If someone gave the wrong answer, or was registered but didn't show up, you can change their answer here for the last 4 weeks. Only you and the event's admins have access to this feature.",
 		"status-attended": "Attended",
 		"status-no-show": "No-show",
 		"status-missed": "Didn't attend",
@@ -415,6 +415,8 @@
 		"status-no-answer": "No answer",
 		"status-registered": "Registered",
 		"status-unregistered": "Unregistered",
-		"upcoming": "Upcoming"
+		"upcoming": "Upcoming",
+		"section-current": "Current event",
+		"section-past": "Past events"
 	}
 }

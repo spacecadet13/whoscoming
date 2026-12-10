@@ -398,7 +398,7 @@
 	"attendance-dialog": {
 		"menu-item": "Rediger fremmøde",
 		"title": "Rediger fremmøde",
-		"intro": "Ret status for det kommende event og de afholdte events de seneste 4 uger. En no-show tæller som ikke deltaget.",
+		"intro": "Hvis en person afgav forkert svar, eller var tilmeldt men ikke dukkede op, kan du ændre vedkommendes svar her for de seneste 4 uger. Kun du og administratorer på eventen har adgang til denne funktion.",
 		"status-attended": "Deltog",
 		"status-no-show": "No-show",
 		"status-missed": "Deltog ikke",
@@ -415,6 +415,8 @@
 		"status-no-answer": "Intet svar",
 		"status-registered": "Tilmeldt",
 		"status-unregistered": "Frameldt",
-		"upcoming": "Kommende"
+		"upcoming": "Kommende",
+		"section-current": "Indeværende event",
+		"section-past": "Tidligere events"
 	}
 }
