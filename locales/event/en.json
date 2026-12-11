@@ -189,5 +189,11 @@
 	},
 	"announcement": {
 		"cancelled": "Cancelled"
+	},
+	"undo": {
+		"registered": "registered",
+		"unregistered": "unregistered",
+		"undo": "Undo",
+		"failed": "Couldn't undo"
 	}
 }

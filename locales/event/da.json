@@ -189,5 +189,11 @@
 	},
 	"announcement": {
 		"cancelled": "Aflyst"
+	},
+	"undo": {
+		"registered": "tilmeldt",
+		"unregistered": "frameldt",
+		"undo": "Fortryd",
+		"failed": "Kunne ikke fortrydes"
 	}
 }

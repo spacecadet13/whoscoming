@@ -432,6 +432,7 @@
 		"log-signed-in": "Logget ind som",
 		"log-device": "Enhed",
 		"log-network": "Netværk",
-		"log-other-device": "Anden enhed end personens sædvanlige"
+		"log-other-device": "Anden enhed end personens sædvanlige",
+		"log-undone": "Fortrudt kl."
 	}
 }

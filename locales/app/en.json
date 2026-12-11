@@ -432,6 +432,7 @@
 		"log-signed-in": "Logged in as",
 		"log-device": "Device",
 		"log-network": "Network",
-		"log-other-device": "Not this person's usual device"
+		"log-other-device": "Not this person's usual device",
+		"log-undone": "Undone at"
 	}
 }
