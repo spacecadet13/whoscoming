@@ -102,6 +102,7 @@
 		"history-milestone-attended": "Attended for the {count}th time",
 		"history-cancelled-by-organizer": "Cancelled",
 		"options": "Options",
+		"options-detail": "times picked",
 		"options-tooltip": "How many times the person picked each of the event's options at events that took place."
 	},
 	"past-events": {

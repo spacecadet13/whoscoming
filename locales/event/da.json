@@ -102,6 +102,7 @@
 		"history-milestone-attended": "Deltog for {count}. gang",
 		"history-cancelled-by-organizer": "Aflyst",
 		"options": "Valg",
+		"options-detail": "antal gange valgt",
 		"options-tooltip": "Hvor mange gange personen har valgt hver af eventets valgmuligheder ved afholdte events."
 	},
 	"past-events": {
