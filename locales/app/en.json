@@ -228,7 +228,16 @@
 			"delete-option-confirm": "Delete option?",
 			"custom-option-emoji-text-placeholder": "Select emoji and write a text...",
 			"custom-option-text-placeholder": "Enter text...",
-			"confirm-yes": "Yes"
+			"confirm-yes": "Yes",
+			"selectable-by-label": "Can be picked by",
+			"selectable-by-all": "Everyone",
+			"selectable-by-registered": "Registered",
+			"selectable-by-unregistered": "Not registered",
+			"status-label": "Show as status",
+			"status-color-label": "Colour",
+			"color-blue": "Blue",
+			"color-yellow": "Yellow",
+			"color-brown": "Brown"
 		},
 		"design": {
 			"tab-label": "Design",

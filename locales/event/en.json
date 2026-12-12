@@ -100,7 +100,9 @@
 		"history-milestone-first": "Attended for the first time",
 		"history-milestone-streak": "Attended {count} times in a row",
 		"history-milestone-attended": "Attended for the {count}th time",
-		"history-cancelled-by-organizer": "Cancelled"
+		"history-cancelled-by-organizer": "Cancelled",
+		"options": "Options",
+		"options-tooltip": "How many times the person picked each of the event's options at events that took place."
 	},
 	"past-events": {
 		"header": "Past events",

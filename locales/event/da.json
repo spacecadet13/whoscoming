@@ -100,7 +100,9 @@
 		"history-milestone-first": "Deltog for første gang",
 		"history-milestone-streak": "Deltog {count} gange i træk",
 		"history-milestone-attended": "Deltog for {count}. gang",
-		"history-cancelled-by-organizer": "Aflyst"
+		"history-cancelled-by-organizer": "Aflyst",
+		"options": "Valg",
+		"options-tooltip": "Hvor mange gange personen har valgt hver af eventets valgmuligheder ved afholdte events."
 	},
 	"past-events": {
 		"header": "Tidligere events",

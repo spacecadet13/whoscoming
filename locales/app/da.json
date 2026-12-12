@@ -228,7 +228,16 @@
 			"delete-option-confirm": "Slet valgmulighed?",
 			"custom-option-emoji-text-placeholder": "Vælg emoji og skriv en tekst...",
 			"custom-option-text-placeholder": "Indtast tekst...",
-			"confirm-yes": "Ja"
+			"confirm-yes": "Ja",
+			"selectable-by-label": "Kan vælges af",
+			"selectable-by-all": "Alle",
+			"selectable-by-registered": "Tilmeldte",
+			"selectable-by-unregistered": "Ikke tilmeldte",
+			"status-label": "Vis som status",
+			"status-color-label": "Farve",
+			"color-blue": "Blå",
+			"color-yellow": "Gul",
+			"color-brown": "Brun"
 		},
 		"design": {
 			"tab-label": "Design",
