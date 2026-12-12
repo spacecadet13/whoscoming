@@ -237,7 +237,8 @@
 			"status-color-label": "Colour",
 			"color-blue": "Blue",
 			"color-yellow": "Yellow",
-			"color-brown": "Brown"
+			"color-brown": "Brown",
+			"color-purple": "Purple"
 		},
 		"design": {
 			"tab-label": "Design",

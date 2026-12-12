@@ -237,7 +237,8 @@
 			"status-color-label": "Farve",
 			"color-blue": "Blå",
 			"color-yellow": "Gul",
-			"color-brown": "Brun"
+			"color-brown": "Brun",
+			"color-purple": "Lilla"
 		},
 		"design": {
 			"tab-label": "Design",
