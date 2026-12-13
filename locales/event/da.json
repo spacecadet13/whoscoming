@@ -209,6 +209,7 @@
 		"sex-neutral": "Person",
 		"sex-male": "Mand",
 		"style-label": "Hår og stil",
-		"skin-tone-label": "Hudfarve"
+		"skin-tone-label": "Hudfarve",
+		"no-styles": "Ingen stilarter tilgængelige for denne aldersgruppe"
 	}
 }

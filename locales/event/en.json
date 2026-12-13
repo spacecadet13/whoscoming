@@ -205,10 +205,11 @@
 		"age-child": "Child",
 		"age-adult": "Adult",
 		"age-older": "Older",
-		"sex-female": "Woman",
+		"sex-female": "Female",
 		"sex-neutral": "Person",
-		"sex-male": "Man",
+		"sex-male": "Male",
 		"style-label": "Hair and style",
-		"skin-tone-label": "Skin tone"
+		"skin-tone-label": "Skin tone",
+		"no-styles": "No styles available for this age group"
 	}
 }
