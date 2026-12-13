@@ -201,12 +201,7 @@
 	},
 	"people-avatar": {
 		"age-label": "Age",
-		"age-baby": "Baby",
-		"age-child": "Child",
-		"age-adult": "Adult",
-		"age-older": "Older",
 		"sex-female": "Female",
-		"sex-neutral": "Person",
 		"sex-male": "Male",
 		"style-label": "Hair and style",
 		"skin-tone-label": "Skin tone",
