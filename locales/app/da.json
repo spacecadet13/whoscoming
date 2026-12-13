@@ -240,7 +240,8 @@
 			"color-brown": "Brun",
 			"color-gray": "Grå",
 			"color-purple": "Lilla",
-			"status-preview-person": "Demoperson"
+			"status-preview-person": "Demoperson",
+			"status-label-info": "Valgmuligheden bliver til en status i stedet for et ekstra valg. Når en person vælger den, erstatter den personens tilmelding eller framelding, og personens række vises i den valgte farve med emojien i stedet for ✓ eller ✗. Brug det fx til \"Kommer kun til kaffen\" – folk, der ikke deltager, men stadig kigger forbi. De tæller ikke med som tilmeldte."
 		},
 		"design": {
 			"tab-label": "Design",
