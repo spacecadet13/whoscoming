@@ -198,5 +198,17 @@
 		"unregistered": "frameldt",
 		"undo": "Fortryd",
 		"failed": "Kunne ikke fortrydes"
+	},
+	"people-avatar": {
+		"age-label": "Alder",
+		"age-baby": "Baby",
+		"age-child": "Barn",
+		"age-adult": "Voksen",
+		"age-older": "Ældre",
+		"sex-female": "Kvinde",
+		"sex-neutral": "Person",
+		"sex-male": "Mand",
+		"style-label": "Hår og stil",
+		"skin-tone-label": "Hudfarve"
 	}
 }

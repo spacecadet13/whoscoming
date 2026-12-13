@@ -198,5 +198,17 @@
 		"unregistered": "unregistered",
 		"undo": "Undo",
 		"failed": "Couldn't undo"
+	},
+	"people-avatar": {
+		"age-label": "Age",
+		"age-baby": "Baby",
+		"age-child": "Child",
+		"age-adult": "Adult",
+		"age-older": "Older",
+		"sex-female": "Woman",
+		"sex-neutral": "Person",
+		"sex-male": "Man",
+		"style-label": "Hair and style",
+		"skin-tone-label": "Skin tone"
 	}
 }
