@@ -241,7 +241,7 @@
 			"color-gray": "Gray",
 			"color-purple": "Purple",
 			"status-preview-person": "Demo person",
-			"status-label-info": "The option becomes a status instead of an extra choice. When someone picks it, it replaces their registration or unregistration, and their row is shown in the chosen colour with the emoji instead of ✓ or ✗. Use it for e.g. \"Only coming for coffee\" – people who aren't taking part but still drop by. They don't count as registered."
+			"status-label-info": "The option becomes a status instead of a regular add-on. When someone picks it, it replaces their registration (green) or unregistration (red), and they're shown in the chosen colour with the matching emoji instead.\n\nUse it e.g. for people who have a supporting role around the event but don't take part in the event itself. They don't count as registered, and therefore also have limited stats."
 		},
 		"design": {
 			"tab-label": "Design",
