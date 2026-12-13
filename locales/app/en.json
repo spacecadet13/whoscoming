@@ -239,7 +239,8 @@
 			"color-yellow": "Yellow",
 			"color-brown": "Brown",
 			"color-gray": "Gray",
-			"color-purple": "Purple"
+			"color-purple": "Purple",
+			"status-preview-person": "Demo person"
 		},
 		"design": {
 			"tab-label": "Design",
