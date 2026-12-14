@@ -211,7 +211,9 @@
 			"custom-upcoming-date-plural": "upcoming dates selected",
 			"custom-use-previous-event": "Use the previous event's value",
 			"custom-inactive-never": "Never",
-			"custom-remove-date-confirm": "Remove this date?"
+			"custom-remove-date-confirm": "Remove this date?",
+			"custom-past-title": "Pick new dates",
+			"custom-past-text": "Your events have taken place. You can add more dates in the calendar. The first new event reuses the info from the most recent event, and becomes available to invitees as soon as you save."
 		},
 		"options": {
 			"tab-label": "Options",

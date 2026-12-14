@@ -206,5 +206,10 @@
 		"style-label": "Hår og stil",
 		"skin-tone-label": "Hudfarve",
 		"no-styles": "Ingen stilarter tilgængelige for denne aldersgruppe"
+	},
+	"attendance-lock": {
+		"ended": "Eventen har fundet sted, og tilmelding kan derfor ikke længere ændres",
+		"cancelled": "Eventen er aflyst, og tilmelding kan derfor ikke ændres",
+		"locked": "Tilmelding er i øjeblikket deaktiveret af eventarrangøren."
 	}
 }

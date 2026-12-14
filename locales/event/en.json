@@ -206,5 +206,10 @@
 		"style-label": "Hair and style",
 		"skin-tone-label": "Skin tone",
 		"no-styles": "No styles available for this age group"
+	},
+	"attendance-lock": {
+		"ended": "The event has taken place, so registration can no longer be changed",
+		"cancelled": "The event is cancelled, so registration can't be changed",
+		"locked": "Registration is currently disabled by the event organizer."
 	}
 }
