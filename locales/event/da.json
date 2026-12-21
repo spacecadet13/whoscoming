@@ -124,6 +124,7 @@
 		"options-tooltip": "Hvor mange gange personen har valgt hver af eventets valgmuligheder ved afholdte events.",
 		"yearly-score-more": "Der gives desuden point for milestones m.m.",
 		"yearly-score-link": "Se den fulde pointoversigt her",
+		"yearly-score-link-person": "Se hvordan du får point",
 		"rules-title": "Sådan får du point i {year}",
 		"rules-section-sessions": "For hver event",
 		"rules-section-streaks": "Streaks og milepæle",

@@ -124,6 +124,7 @@
 		"options-tooltip": "How many times the person picked each of the event's options at events that took place.",
 		"yearly-score-more": "Points are also given for milestones and more.",
 		"yearly-score-link": "See the full points overview here",
+		"yearly-score-link-person": "See how you earn points",
 		"rules-title": "How to earn points in {year}",
 		"rules-section-sessions": "For every event",
 		"rules-section-streaks": "Streaks and milestones",
