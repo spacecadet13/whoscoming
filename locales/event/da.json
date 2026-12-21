@@ -148,7 +148,7 @@
 		"rules-each": "+10 hver",
 		"rules-quickest-detail": "Kræver svar til mindst halvdelen af årets events",
 		"rules-notes": "Aflyste events giver ingen point og bryder ikke en streak. Alle starter forfra på 0 den 1. januar, og scoren kan godt blive negativ.",
-		"yearly-tip-per-attendance": "1 point pr. deltagelse",
+		"yearly-tip-per-attendance": "+1 pr. deltagelse",
 		"leader-note-too-new": "Eventen har ikke kørt længe nok til at give bonuspoint i år (mindst et halvt år).",
 		"rules-most-status-detail": "Valgt flest gange i {year}"
 	},

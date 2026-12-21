@@ -148,7 +148,7 @@
 		"rules-each": "+10 each",
 		"rules-quickest-detail": "Needs answers for at least half of the year's events",
 		"rules-notes": "Cancelled events give no points and don't break a streak. Everyone starts over at 0 on 1 January, and the score can go below zero.",
-		"yearly-tip-per-attendance": "1 point per attendance",
+		"yearly-tip-per-attendance": "+1 per attendance",
 		"leader-note-too-new": "The event hasn't run long enough to give bonus points this year (at least half a year).",
 		"rules-most-status-detail": "Picked the most times in {year}"
 	},
