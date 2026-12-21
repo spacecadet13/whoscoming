@@ -118,7 +118,7 @@
 		"options": "Options",
 		"options-detail": "times picked",
 		"options-tooltip": "How many times the person picked each of the event's options at events that took place.",
-		"yearly-score-more": "Points are also given for streak milestones and more.",
+		"yearly-score-more": "Points are also given for milestones and more.",
 		"yearly-score-link": "See the full points overview here",
 		"rules-title": "How to earn points in {year}",
 		"rules-section-sessions": "For every event",
@@ -138,7 +138,7 @@
 		"rules-per-attendance": "+1 each",
 		"rules-milestones": "50, 100, 250 and 500 attendances",
 		"rules-quickest-detail": "Needs answers for at least half of the year's events",
-		"rules-notes": "Cancelled events give no points and don't break a streak. Everyone starts over at 0 on 1 January, and the score can go below zero.",
+		"rules-notes": "Cancelled events give no points and don't break a streak. Everyone starts over at 0 on 1 January.",
 		"rules-most-status-detail": "Picked {option} the most times in {year}",
 		"rules-most-status": "Most {emoji}"
 	},
