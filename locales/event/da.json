@@ -118,7 +118,7 @@
 		"options": "Valg",
 		"options-detail": "antal gange valgt",
 		"options-tooltip": "Hvor mange gange personen har valgt hver af eventets valgmuligheder ved afholdte events.",
-		"yearly-score-more": "Der gives desuden point for streak-milestones m.m.",
+		"yearly-score-more": "Der gives desuden point for milestones m.m.",
 		"yearly-score-link": "Se den fulde pointoversigt her",
 		"rules-title": "Sådan får du point i {year}",
 		"rules-section-sessions": "For hver event",
@@ -138,7 +138,7 @@
 		"rules-per-attendance": "+1 pr.",
 		"rules-milestones": "50, 100, 250 og 500 deltagelser",
 		"rules-quickest-detail": "Kræver svar til mindst halvdelen af årets events",
-		"rules-notes": "Aflyste events giver ingen point og bryder ikke en streak. Alle starter forfra på 0 den 1. januar, og scoren kan godt blive negativ.",
+		"rules-notes": "Aflyste events giver ingen point og bryder ikke en persons streak. Alle starter forfra på 0 den 1. januar.",
 		"rules-most-status-detail": "Har valgt {option} flest gange i {year}",
 		"rules-most-status": "Flest {emoji}"
 	},
