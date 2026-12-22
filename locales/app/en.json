@@ -315,7 +315,7 @@
 			"medals-label": "Medals for streaks and number of attendances",
 			"medals-info": "Given for every 10 attendances in a row and at 50, 100, 250 and 500 attendances. Medals are shown on the attendee list and in the Scoreboard, and give extra points in the yearly score.",
 			"yearly-score-label": "Yearly score with points for every event",
-			"yearly-score-info": "Attendees collect points during the year, for example for attending and for their best streak, while no-shows cost points. The score is shown in the Scoreboard and starts over every year.",
+			"yearly-score-info": "Attendees collect points during the year, for example for attending and for their best streak. The score is shown in the Scoreboard and starts over every year.",
 			"visibility-everyone": "All invitees",
 			"visibility-admins": "You and admins",
 			"visibility-off": "Off",
