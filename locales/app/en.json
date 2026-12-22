@@ -408,7 +408,7 @@
 		"attendees-many": "{count} registered",
 		"milestone-first": "First event held",
 		"milestone-held": "{count} events held",
-		"milestone-streak": "Held {count} weeks in a row"
+		"milestone-streak": "Held {count} times in a row"
 	},
 	"attendance-dialog": {
 		"menu-item": "Edit attendance",

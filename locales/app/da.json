@@ -408,7 +408,7 @@
 		"attendees-many": "{count} tilmeldte",
 		"milestone-first": "Første event afholdt",
 		"milestone-held": "{count} events afholdt",
-		"milestone-streak": "Afholdt {count} uger i træk"
+		"milestone-streak": "Afholdt {count} gange i træk"
 	},
 	"attendance-dialog": {
 		"menu-item": "Rediger fremmøde",
