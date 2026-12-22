@@ -128,6 +128,7 @@
 		"rules-title": "Sådan får du point i {year}",
 		"rules-section-sessions": "For hver event",
 		"rules-section-streaks": "Streaks og milepæle",
+		"rules-section-streaks-only": "Streaks",
 		"rules-section-winners": "Når året er omme",
 		"rules-winners-intro": "Vinderen af hver kategori får bonuspoint, hvis eventen har kørt i mindst et halvt år. Står flere lige, får de alle point.",
 		"rules-attended": "Deltagelse",

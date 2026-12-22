@@ -128,6 +128,7 @@
 		"rules-title": "How to earn points in {year}",
 		"rules-section-sessions": "For every event",
 		"rules-section-streaks": "Streaks and milestones",
+		"rules-section-streaks-only": "Streaks",
 		"rules-section-winners": "When the year is over",
 		"rules-winners-intro": "The winner of each category gets bonus points if the event has run for at least half a year. If several are tied, they all get them.",
 		"rules-attended": "Attendance",
