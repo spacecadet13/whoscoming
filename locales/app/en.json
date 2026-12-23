@@ -314,6 +314,7 @@
 			"scoreboard-info": "A ranking of attendees with personal stats, such as attendance count and streaks. Choose who can see it.",
 			"medals-label": "Medals for streaks and number of attendances",
 			"medals-info": "Given for every 10 attendances in a row and at 50, 100, 250 and 500 attendances. Medals are shown on the attendee list and in the Scoreboard, and give extra points in the yearly score.",
+			"medals-info-goals": "Given for every {n} attendances in a row and at {list} attendances. Medals are shown on the attendee list and in the Scoreboard, and give extra points in the yearly score.",
 			"yearly-score-label": "Yearly score with points for every event",
 			"yearly-score-info": "Attendees collect points during the year, for example for attending and for their best streak. The score is shown in the Scoreboard and starts over every year.",
 			"category-winners-label": "Bonus points for category winners",

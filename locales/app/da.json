@@ -314,6 +314,7 @@
 			"scoreboard-info": "En rangliste over deltagerne med personlig statistik, f.eks. antal fremmøder og streaks. Vælg, hvem der kan se den.",
 			"medals-label": "Giv medaljer for streaks og antal deltagelser",
 			"medals-info": "Gives for hver 10. deltagelse i træk og ved 50, 100, 250 og 500 deltagelser. Medaljer vises på deltagerlisten og i Scoreboard, og giver ekstra point i årsscoren.",
+			"medals-info-goals": "Gives for hver {n}. deltagelse i træk og ved {list} deltagelser. Medaljer vises på deltagerlisten og i Scoreboard, og giver ekstra point i årsscoren.",
 			"yearly-score-label": "Vis årsscore med point for hver event",
 			"yearly-score-info": "Deltagerne samler point i løbet af året, f.eks. for at deltage og for deres bedste streak. Scoren vises i Scoreboard og starter forfra hvert år.",
 			"category-winners-label": "Giv bonuspoint til kategorivindere",
