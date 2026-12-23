@@ -70,6 +70,7 @@
 		"leader-best-streak": "Longest streak",
 		"leader-quickest-response": "Quickest response",
 		"leader-most-unregistered": "Most unregistrations",
+		"winner-medal": "Category winner {year}",
 		"attended": "Attended",
 		"unregistered": "Unregistered",
 		"missed": "Missed",
