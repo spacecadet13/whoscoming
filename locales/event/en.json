@@ -66,6 +66,8 @@
 		"score-milestones": "Attendance milestones",
 		"score-winners": "Category winner",
 		"score-total": "Total",
+		"score-empty-none-held": "No events have been held yet.\nPoints are given the day after each event.",
+		"score-empty-no-points": "No points yet.\nPoints are given for attending or unregistering.",
 		"leader-most-attended": "Most attendances",
 		"leader-best-streak": "Longest streak",
 		"leader-quickest-response": "Quickest response",
