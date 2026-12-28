@@ -417,7 +417,10 @@
 		"attendees-many": "{count} registered",
 		"milestone-first": "First event held",
 		"milestone-held": "{count} events held",
-		"milestone-streak": "Held {count} times in a row"
+		"milestone-streak": "Held {count} times in a row",
+		"countdown-today": "The next event is today",
+		"countdown-one": "{count} day until the next event on {date}",
+		"countdown-many": "{count} days until the next event on {date}"
 	},
 	"attendance-dialog": {
 		"menu-item": "Edit attendance",

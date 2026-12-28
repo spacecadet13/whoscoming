@@ -417,7 +417,10 @@
 		"attendees-many": "{count} tilmeldte",
 		"milestone-first": "Første event afholdt",
 		"milestone-held": "{count} events afholdt",
-		"milestone-streak": "Afholdt {count} gange i træk"
+		"milestone-streak": "Afholdt {count} gange i træk",
+		"countdown-today": "Næste event er i dag",
+		"countdown-one": "{count} dag til næste event {date}",
+		"countdown-many": "{count} dage til næste event {date}"
 	},
 	"attendance-dialog": {
 		"menu-item": "Rediger fremmøde",
