@@ -67,6 +67,7 @@
 		"score-winners": "Kategorivinder",
 		"score-total": "I alt",
 		"score-empty-none-held": "Der er ikke afholdt nogen events endnu.\nPoint tildeles dagen efter hver event.",
+		"score-empty-none-held-year": "Der er ikke afholdt nogle events i {year}.\nPoint tildeles dagen efter hver event.",
 		"score-empty-no-points": "Ingen point endnu.\nDer gives point, når man deltager eller framelder sig.",
 		"leader-most-attended": "Flest deltagelser",
 		"leader-best-streak": "Længste streak",
